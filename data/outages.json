@@ -1,8 +1,8 @@
 {
- "lastUpdated": "2026-12-04 13:42:54",
+ "lastUpdated": "2026-12-04 20:33:37",
  "totals": {
-  "customers": 690579,
-  "outages": 1,
+  "customers": 690625,
+  "outages": 2,
   "incidents": 1
  },
  "southport": null,
@@ -11,27 +11,27 @@
   {
    "level": "town",
    "opco": "CMP",
-   "county": "WALDO",
-   "town": "STOCKTON SPRINGS",
-   "customers": 1197,
-   "Outages": 1,
+   "county": "SAGADAHOC",
+   "town": "BATH",
+   "customers": 5305,
+   "Outages": 2,
    "incidents": 1,
-   "EstRest": "12/4/2026 3:15:00 PM"
+   "EstRest": "12/4/2026 11:30:00 PM"
   },
   {
    "level": "street",
    "opco": "CMP",
-   "county": "WALDO",
-   "town": "STOCKTON SPRINGS",
-   "hamlet": "STOCKTON SPRINGS",
-   "street": "COUNTY RD",
-   "customers": 6,
+   "county": "SAGADAHOC",
+   "town": "BATH",
+   "hamlet": "BATH",
+   "street": "FLORAL ST",
+   "customers": 40,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/4/2026 3:15:00 PM",
-   "crewstatus": "ENRT ",
+   "EstRest": "12/4/2026 11:30:00 PM",
+   "crewstatus": "ONST ",
    "cause": "",
-   "incidentnumber": "0049X2"
+   "incidentnumber": "0049YS"
   }
  ]
 }
