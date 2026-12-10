@@ -1,9 +1,9 @@
 {
- "lastUpdated": "2026-12-09 09:48:12",
+ "lastUpdated": "2026-12-10 00:29:06",
  "totals": {
   "customers": 690681,
-  "outages": 23,
-  "incidents": 3
+  "outages": 399,
+  "incidents": 1
  },
  "southport": null,
  "lincolnCounty": null,
@@ -11,77 +11,77 @@
   {
    "level": "town",
    "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "DAVIS",
-   "customers": 37,
-   "Outages": 1,
+   "county": "KENNEBEC",
+   "town": "LITCHFIELD",
+   "customers": 2332,
+   "Outages": 364,
    "incidents": 1,
-   "EstRest": "12/9/2026 11:30:00 AM"
+   "EstRest": "12/10/2026 12:45:00 AM"
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "SAGADAHOC",
-   "town": "TOPSHAM",
-   "customers": 5493,
-   "Outages": 21,
-   "incidents": 1,
-   "EstRest": "12/9/2026 11:15:00 AM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "YORK",
-   "town": "ELIOT",
-   "customers": 3929,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "12/9/2026 10:45:00 AM"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "DAVIS",
-   "hamlet": "DAVIS",
-   "street": "GRANTS CAMP RD",
-   "customers": 2,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "12/9/2026 11:30:00 AM",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004CBX"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "SAGADAHOC",
-   "town": "TOPSHAM",
-   "hamlet": "TOPSHAM",
-   "street": "PINEWOOD DR",
-   "customers": 45,
+   "county": "KENNEBEC",
+   "town": "MONMOUTH",
+   "customers": 2477,
    "Outages": 14,
    "incidents": 1,
-   "EstRest": "12/9/2026 11:15:00 AM",
-   "crewstatus": "ONST ",
-   "cause": "",
-   "incidentnumber": "004CBW"
+   "EstRest": "12/10/2026 12:45:00 AM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "KENNEBEC",
+   "town": "WEST GARDINER",
+   "customers": 2103,
+   "Outages": 21,
+   "incidents": 1,
+   "EstRest": "12/10/2026 12:45:00 AM"
   },
   {
    "level": "street",
    "opco": "CMP",
-   "county": "YORK",
-   "town": "ELIOT",
-   "hamlet": "ELIOT",
-   "street": "GOODWIN RD",
-   "customers": 221,
-   "Outages": 1,
+   "county": "KENNEBEC",
+   "town": "LITCHFIELD",
+   "hamlet": "LITCHFIELD",
+   "street": "LINTONIA DR",
+   "customers": 15,
+   "Outages": 15,
    "incidents": 1,
-   "EstRest": "12/9/2026 10:45:00 AM",
+   "EstRest": "12/10/2026 12:45:00 AM",
    "crewstatus": "ONST ",
    "cause": "",
-   "incidentnumber": "004CBM"
+   "incidentnumber": "004CGA"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "KENNEBEC",
+   "town": "MONMOUTH",
+   "hamlet": "MONMOUTH",
+   "street": "ROUTE 126",
+   "customers": 27,
+   "Outages": 4,
+   "incidents": 1,
+   "EstRest": "12/10/2026 12:45:00 AM",
+   "crewstatus": "ONST ",
+   "cause": "",
+   "incidentnumber": "004CGA"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "KENNEBEC",
+   "town": "WEST GARDINER",
+   "hamlet": "WEST GARDINER",
+   "street": "OXBOW LN",
+   "customers": 2,
+   "Outages": 2,
+   "incidents": 1,
+   "EstRest": "12/10/2026 12:45:00 AM",
+   "crewstatus": "ONST ",
+   "cause": "",
+   "incidentnumber": "004CGA"
   }
  ]
 }
