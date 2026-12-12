@@ -1,11 +1,37 @@
 {
- "lastUpdated": "2026-12-11 05:56:16",
+ "lastUpdated": "2026-12-11 23:09:44",
  "totals": {
-  "customers": 690715,
-  "outages": 0,
-  "incidents": 0
+  "customers": 690762,
+  "outages": 1,
+  "incidents": 1
  },
  "southport": null,
  "lincolnCounty": null,
- "towns": []
+ "towns": [
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "SCARBOROUGH",
+   "customers": 13190,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": ""
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "SCARBOROUGH",
+   "hamlet": "SCARBOROUGH",
+   "street": "ELMWOOD AVE",
+   "customers": 24,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "",
+   "crewstatus": "     ",
+   "cause": "",
+   "incidentnumber": "004CM1"
+  }
+ ]
 }
