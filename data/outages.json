@@ -1,9 +1,9 @@
 {
- "lastUpdated": "2026-12-17 15:34:12",
+ "lastUpdated": "2026-12-17 18:50:52",
  "totals": {
-  "customers": 690822,
-  "outages": 24293,
-  "incidents": 658
+  "customers": 690831,
+  "outages": 17475,
+  "incidents": 579
  },
  "southport": null,
  "lincolnCounty": {
@@ -11,40 +11,20 @@
   "opco": "CMP",
   "county": "LINCOLN",
   "customers": 29109,
-  "Outages": 29,
-  "incidents": 3,
-  "EstRest": "12/17/2026 4:30:00 PM"
+  "Outages": 2,
+  "incidents": 2,
+  "EstRest": ""
  },
  "towns": [
   {
    "level": "town",
    "opco": "CMP",
-   "county": "SAGADAHOC",
-   "town": "BOWDOIN",
-   "customers": 1527,
+   "county": "KNOX",
+   "town": "OWLS HEAD",
+   "customers": 1329,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "ANDROSCOGGIN",
-   "town": "TURNER",
-   "customers": 3220,
-   "Outages": 15,
-   "incidents": 4,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "ANDROSCOGGIN",
-   "town": "LIVERMORE",
-   "customers": 1398,
-   "Outages": 26,
-   "incidents": 3,
-   "EstRest": "12/17/2026 6:00:00 PM"
+   "EstRest": "12/17/2026 7:15:00 PM"
   },
   {
    "level": "town",
@@ -54,227 +34,37 @@
    "customers": 2314,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/17/2026 7:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
    "county": "ANDROSCOGGIN",
-   "town": "AUBURN",
-   "customers": 13634,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "ANDROSCOGGIN",
-   "town": "MINOT",
-   "customers": 1306,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "ANDROSCOGGIN",
-   "town": "POLAND",
-   "customers": 3405,
-   "Outages": 8,
+   "town": "LIVERMORE",
+   "customers": 1398,
+   "Outages": 21,
    "incidents": 2,
-   "EstRest": ""
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "PENOBSCOT",
-   "town": "ETNA",
-   "customers": 691,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "PENOBSCOT",
-   "town": "STETSON",
-   "customers": 749,
-   "Outages": 5,
+   "county": "ANDROSCOGGIN",
+   "town": "TURNER",
+   "customers": 3220,
+   "Outages": 15,
    "incidents": 4,
-   "EstRest": ""
+   "EstRest": "12/18/2026 12:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "PENOBSCOT",
-   "town": "GLENBURN",
-   "customers": 212,
-   "Outages": 5,
-   "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "PENOBSCOT",
-   "town": "HERMON",
-   "customers": 3124,
+   "county": "ANDROSCOGGIN",
+   "town": "LEWISTON",
+   "customers": 19462,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "LINCOLN",
-   "town": "BRISTOL",
-   "customers": 3112,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "LINCOLN",
-   "town": "DRESDEN",
-   "customers": 1052,
-   "Outages": 3,
-   "incidents": 1,
-   "EstRest": "12/17/2026 9:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "LINCOLN",
-   "town": "WISCASSET",
-   "customers": 2489,
-   "Outages": 25,
-   "incidents": 1,
-   "EstRest": "12/17/2026 4:30:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "PISCATAQUIS",
-   "town": "GUILFORD",
-   "customers": 927,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "PISCATAQUIS",
-   "town": "DOVER-FOXCROFT",
-   "customers": 2724,
-   "Outages": 2,
-   "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "PISCATAQUIS",
-   "town": "GREENVILLE",
-   "customers": 2071,
-   "Outages": 10,
-   "incidents": 6,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "PISCATAQUIS",
-   "town": "BEAVER COVE PLT",
-   "customers": 296,
-   "Outages": 18,
-   "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "PISCATAQUIS",
-   "town": "PARKMAN",
-   "customers": 549,
-   "Outages": 22,
-   "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "PISCATAQUIS",
-   "town": "ABBOT",
-   "customers": 637,
-   "Outages": 79,
-   "incidents": 4,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "PISCATAQUIS",
-   "town": "ELLIOTSVILLE",
-   "customers": 94,
-   "Outages": 26,
-   "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "PISCATAQUIS",
-   "town": "WILLIMANTIC",
-   "customers": 291,
-   "Outages": 56,
-   "incidents": 3,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "PISCATAQUIS",
-   "town": "WELLINGTON",
-   "customers": 188,
-   "Outages": 4,
-   "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "PISCATAQUIS",
-   "town": "MONSON",
-   "customers": 622,
-   "Outages": 2,
-   "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "KNOX",
-   "town": "CAMDEN",
-   "customers": 3892,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "12/17/2026 4:30:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "KENNEBEC",
-   "town": "MANCHESTER",
-   "customers": 1591,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 12:00:00 PM"
   },
   {
    "level": "town",
@@ -282,8 +72,18 @@
    "county": "KENNEBEC",
    "town": "MONMOUTH",
    "customers": 2477,
-   "Outages": 4,
-   "incidents": 3,
+   "Outages": 3,
+   "incidents": 2,
+   "EstRest": "12/17/2026 8:15:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "KENNEBEC",
+   "town": "CHINA",
+   "customers": 2813,
+   "Outages": 1,
+   "incidents": 1,
    "EstRest": ""
   },
   {
@@ -292,16 +92,6 @@
    "county": "KENNEBEC",
    "town": "WAYNE",
    "customers": 979,
-   "Outages": 7,
-   "incidents": 3,
-   "EstRest": "12/17/2026 6:30:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "KENNEBEC",
-   "town": "MOUNT VERNON",
-   "customers": 1445,
    "Outages": 1,
    "incidents": 1,
    "EstRest": ""
@@ -309,9 +99,9 @@
   {
    "level": "town",
    "opco": "CMP",
-   "county": "KENNEBEC",
-   "town": "FAYETTE",
-   "customers": 985,
+   "county": "LINCOLN",
+   "town": "SOMERVILLE PLT",
+   "customers": 384,
    "Outages": 1,
    "incidents": 1,
    "EstRest": ""
@@ -319,9 +109,9 @@
   {
    "level": "town",
    "opco": "CMP",
-   "county": "KENNEBEC",
-   "town": "WINSLOW",
-   "customers": 4455,
+   "county": "LINCOLN",
+   "town": "WISCASSET",
+   "customers": 2489,
    "Outages": 1,
    "incidents": 1,
    "EstRest": ""
@@ -332,29 +122,99 @@
    "county": "WALDO",
    "town": "BELFAST",
    "customers": 4831,
-   "Outages": 617,
+   "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/17/2026 4:30:00 PM"
+   "EstRest": "12/17/2026 8:30:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "WALDO",
-   "town": "SWANVILLE",
-   "customers": 986,
-   "Outages": 102,
+   "county": "PENOBSCOT",
+   "town": "CARMEL",
+   "customers": 1504,
+   "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/17/2026 4:30:00 PM"
+   "EstRest": ""
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "WALDO",
-   "town": "SEARSPORT",
-   "customers": 1947,
+   "county": "PENOBSCOT",
+   "town": "HERMON",
+   "customers": 3124,
+   "Outages": 2,
+   "incidents": 2,
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "PISCATAQUIS",
+   "town": "DOVER-FOXCROFT",
+   "customers": 2724,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "PISCATAQUIS",
+   "town": "PARKMAN",
+   "customers": 549,
+   "Outages": 22,
+   "incidents": 2,
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "PISCATAQUIS",
+   "town": "ABBOT",
+   "customers": 637,
+   "Outages": 51,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "PISCATAQUIS",
+   "town": "WILLIMANTIC",
+   "customers": 291,
+   "Outages": 57,
+   "incidents": 4,
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "PISCATAQUIS",
+   "town": "WELLINGTON",
+   "customers": 188,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "PISCATAQUIS",
+   "town": "MONSON",
+   "customers": 622,
    "Outages": 3,
+   "incidents": 3,
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "PISCATAQUIS",
+   "town": "BIG MOOSE TWP",
+   "customers": 45,
+   "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/17/2026 4:30:00 PM"
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -364,17 +224,7 @@
    "customers": 2274,
    "Outages": 2,
    "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "YORK",
-   "town": "SHAPLEIGH",
-   "customers": 2525,
-   "Outages": 15,
-   "incidents": 3,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -383,18 +233,8 @@
    "town": "ACTON",
    "customers": 2630,
    "Outages": 10,
-   "incidents": 3,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "YORK",
-   "town": "OLD ORCHARD BEACH",
-   "customers": 8648,
-   "Outages": 9,
-   "incidents": 2,
-   "EstRest": ""
+   "incidents": 4,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -402,19 +242,9 @@
    "county": "YORK",
    "town": "SANFORD",
    "customers": 11768,
-   "Outages": 114,
-   "incidents": 11,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "YORK",
-   "town": "NORTH BERWICK",
-   "customers": 2647,
-   "Outages": 37,
-   "incidents": 3,
-   "EstRest": ""
+   "Outages": 82,
+   "incidents": 10,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -424,7 +254,7 @@
    "customers": 1709,
    "Outages": 3,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -432,9 +262,9 @@
    "county": "YORK",
    "town": "SACO",
    "customers": 11715,
-   "Outages": 70,
-   "incidents": 2,
-   "EstRest": ""
+   "Outages": 69,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -442,29 +272,9 @@
    "county": "YORK",
    "town": "PARSONSFIELD",
    "customers": 1411,
-   "Outages": 99,
-   "incidents": 9,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "YORK",
-   "town": "LIMERICK",
-   "customers": 2143,
-   "Outages": 27,
-   "incidents": 4,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "YORK",
-   "town": "CORNISH",
-   "customers": 993,
-   "Outages": 18,
-   "incidents": 5,
-   "EstRest": "12/17/2026 4:00:00 PM"
+   "Outages": 101,
+   "incidents": 10,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -472,9 +282,19 @@
    "county": "YORK",
    "town": "NEWFIELD",
    "customers": 1397,
-   "Outages": 90,
-   "incidents": 15,
-   "EstRest": "12/17/2026 4:30:00 PM"
+   "Outages": 9,
+   "incidents": 8,
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "YORK",
+   "town": "LIMERICK",
+   "customers": 2143,
+   "Outages": 2,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -482,19 +302,9 @@
    "county": "YORK",
    "town": "LIMINGTON",
    "customers": 2163,
-   "Outages": 169,
-   "incidents": 7,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "YORK",
-   "town": "WELLS",
-   "customers": 11126,
-   "Outages": 297,
-   "incidents": 4,
-   "EstRest": ""
+   "Outages": 2,
+   "incidents": 2,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -504,7 +314,17 @@
    "customers": 2836,
    "Outages": 14,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "YORK",
+   "town": "WELLS",
+   "customers": 11126,
+   "Outages": 15,
+   "incidents": 3,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -512,9 +332,19 @@
    "county": "YORK",
    "town": "ALFRED",
    "customers": 1758,
-   "Outages": 49,
+   "Outages": 34,
    "incidents": 4,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "YORK",
+   "town": "NORTH BERWICK",
+   "customers": 2647,
+   "Outages": 36,
+   "incidents": 5,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -522,9 +352,9 @@
    "county": "YORK",
    "town": "WATERBORO",
    "customers": 4380,
-   "Outages": 4,
-   "incidents": 4,
-   "EstRest": ""
+   "Outages": 3,
+   "incidents": 3,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -532,19 +362,19 @@
    "county": "YORK",
    "town": "KITTERY",
    "customers": 6899,
-   "Outages": 73,
-   "incidents": 4,
-   "EstRest": ""
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
    "county": "YORK",
-   "town": "YORK",
-   "customers": 11320,
-   "Outages": 3,
+   "town": "CORNISH",
+   "customers": 993,
+   "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -552,89 +382,9 @@
    "county": "YORK",
    "town": "LEBANON",
    "customers": 3494,
-   "Outages": 101,
-   "incidents": 7,
-   "EstRest": "12/17/2026 4:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "RAYMOND",
-   "customers": 3675,
-   "Outages": 41,
+   "Outages": 54,
    "incidents": 4,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "BRIDGTON",
-   "customers": 5742,
-   "Outages": 10,
-   "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "NAPLES",
-   "customers": 3907,
-   "Outages": 13,
-   "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "STANDISH",
-   "customers": 5643,
-   "Outages": 568,
-   "incidents": 2,
-   "EstRest": "12/17/2026 5:30:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "BALDWIN",
-   "customers": 933,
-   "Outages": 273,
-   "incidents": 15,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "SEBAGO",
-   "customers": 1844,
-   "Outages": 1096,
-   "incidents": 6,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "HARPSWELL",
-   "customers": 4766,
-   "Outages": 9,
-   "incidents": 2,
-   "EstRest": "12/17/2026 7:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "FREEPORT",
-   "customers": 5266,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -642,9 +392,9 @@
    "county": "CUMBERLAND",
    "town": "GRAY",
    "customers": 5270,
-   "Outages": 4,
-   "incidents": 2,
-   "EstRest": "12/17/2026 6:00:00 PM"
+   "Outages": 6,
+   "incidents": 4,
+   "EstRest": "12/18/2026 12:00:00 PM"
   },
   {
    "level": "town",
@@ -652,9 +402,9 @@
    "county": "CUMBERLAND",
    "town": "NEW GLOUCESTER",
    "customers": 3108,
-   "Outages": 7,
-   "incidents": 6,
-   "EstRest": "12/17/2026 6:00:00 PM"
+   "Outages": 5,
+   "incidents": 5,
+   "EstRest": "12/18/2026 12:00:00 PM"
   },
   {
    "level": "town",
@@ -662,19 +412,79 @@
    "county": "CUMBERLAND",
    "town": "HARRISON",
    "customers": 2262,
-   "Outages": 10,
-   "incidents": 5,
-   "EstRest": ""
+   "Outages": 7,
+   "incidents": 3,
+   "EstRest": "12/19/2026 6:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
    "county": "CUMBERLAND",
-   "town": "GORHAM",
-   "customers": 8159,
-   "Outages": 1,
+   "town": "RAYMOND",
+   "customers": 3675,
+   "Outages": 34,
    "incidents": 1,
-   "EstRest": "12/17/2026 4:30:00 PM"
+   "EstRest": "12/19/2026 6:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "BRIDGTON",
+   "customers": 5742,
+   "Outages": 12,
+   "incidents": 3,
+   "EstRest": "12/19/2026 6:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "NAPLES",
+   "customers": 3907,
+   "Outages": 14,
+   "incidents": 3,
+   "EstRest": "12/19/2026 6:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "CAPE ELIZABETH",
+   "customers": 4545,
+   "Outages": 2,
+   "incidents": 1,
+   "EstRest": "12/17/2026 7:45:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "SEBAGO",
+   "customers": 1844,
+   "Outages": 653,
+   "incidents": 1,
+   "EstRest": "12/17/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "STANDISH",
+   "customers": 5643,
+   "Outages": 122,
+   "incidents": 1,
+   "EstRest": "12/17/2026 9:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "BALDWIN",
+   "customers": 933,
+   "Outages": 174,
+   "incidents": 10,
+   "EstRest": "12/19/2026 6:00:00 PM"
   },
   {
    "level": "town",
@@ -684,47 +494,7 @@
    "customers": 334,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "SOMERSET",
-   "town": "THE FORKS",
-   "customers": 190,
-   "Outages": 188,
-   "incidents": 3,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "SOMERSET",
-   "town": "MOOSE RIVER",
-   "customers": 185,
-   "Outages": 88,
-   "incidents": 6,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "SOMERSET",
-   "town": "JACKMAN",
-   "customers": 852,
-   "Outages": 108,
-   "incidents": 8,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "SOMERSET",
-   "town": "DENNISTOWN",
-   "customers": 35,
-   "Outages": 35,
-   "incidents": 3,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -732,9 +502,29 @@
    "county": "SOMERSET",
    "town": "WEST FORKS PLACE",
    "customers": 129,
-   "Outages": 74,
+   "Outages": 105,
+   "incidents": 5,
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "SOMERSET",
+   "town": "JACKMAN",
+   "customers": 852,
+   "Outages": 36,
+   "incidents": 6,
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "SOMERSET",
+   "town": "THE FORKS",
+   "customers": 190,
+   "Outages": 125,
    "incidents": 2,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -744,7 +534,7 @@
    "customers": 16,
    "Outages": 16,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -754,7 +544,27 @@
    "customers": 26,
    "Outages": 26,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "SOMERSET",
+   "town": "DENNISTOWN",
+   "customers": 35,
+   "Outages": 23,
+   "incidents": 3,
+   "EstRest": "12/18/2026 11:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "SOMERSET",
+   "town": "MOOSE RIVER",
+   "customers": 185,
+   "Outages": 8,
+   "incidents": 3,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -762,19 +572,9 @@
    "county": "SOMERSET",
    "town": "CORNVILLE",
    "customers": 749,
-   "Outages": 31,
-   "incidents": 4,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "SOMERSET",
-   "town": "SOLON",
-   "customers": 738,
-   "Outages": 5,
-   "incidents": 4,
-   "EstRest": ""
+   "Outages": 2,
+   "incidents": 2,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -784,7 +584,7 @@
    "customers": 252,
    "Outages": 251,
    "incidents": 2,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -792,19 +592,9 @@
    "county": "SOMERSET",
    "town": "ROCKWOOD",
    "customers": 484,
-   "Outages": 155,
-   "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "SOMERSET",
-   "town": "NEW PORTLAND",
-   "customers": 698,
-   "Outages": 27,
-   "incidents": 9,
-   "EstRest": ""
+   "Outages": 59,
+   "incidents": 5,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -814,7 +604,7 @@
    "customers": 50,
    "Outages": 29,
    "incidents": 2,
-   "EstRest": ""
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -824,17 +614,17 @@
    "customers": 174,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
    "county": "SOMERSET",
-   "town": "ANSON",
-   "customers": 757,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": ""
+   "town": "NEW PORTLAND",
+   "customers": 698,
+   "Outages": 2,
+   "incidents": 2,
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -844,7 +634,7 @@
    "customers": 1242,
    "Outages": 23,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/17/2026 10:00:00 PM"
   },
   {
    "level": "town",
@@ -854,7 +644,7 @@
    "customers": 864,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -862,9 +652,9 @@
    "county": "SOMERSET",
    "town": "MOSCOW",
    "customers": 411,
-   "Outages": 114,
-   "incidents": 8,
-   "EstRest": ""
+   "Outages": 8,
+   "incidents": 6,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -872,9 +662,9 @@
    "county": "SOMERSET",
    "town": "CARATUNK",
    "customers": 205,
-   "Outages": 204,
-   "incidents": 6,
-   "EstRest": ""
+   "Outages": 4,
+   "incidents": 4,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -884,167 +674,47 @@
    "customers": 64,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
    "county": "SOMERSET",
-   "town": "ATHENS",
-   "customers": 643,
+   "town": "TAUNTON-RAYNHAM",
+   "customers": 136,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
    "county": "SOMERSET",
-   "town": "BINGHAM",
-   "customers": 637,
+   "town": "SANDBAR TRACT TWP",
+   "customers": 25,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "JAY",
-   "customers": 2540,
-   "Outages": 4,
-   "incidents": 3,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "CARTHAGE",
-   "customers": 346,
-   "Outages": 37,
-   "incidents": 5,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "WELD",
-   "customers": 656,
-   "Outages": 70,
-   "incidents": 4,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "WILTON",
-   "customers": 2332,
-   "Outages": 3,
-   "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "PHILLIPS",
-   "customers": 730,
-   "Outages": 120,
-   "incidents": 17,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "MADRID",
-   "customers": 208,
-   "Outages": 36,
-   "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "AVON",
-   "customers": 292,
+   "county": "SOMERSET",
+   "town": "CANAAN",
+   "customers": 1247,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "KINGFIELD",
-   "customers": 909,
-   "Outages": 99,
-   "incidents": 8,
-   "EstRest": "12/17/2026 4:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "STRONG",
-   "customers": 756,
-   "Outages": 4,
-   "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "FARMINGTON",
-   "customers": 4235,
-   "Outages": 51,
-   "incidents": 3,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "NEW VINEYARD",
-   "customers": 552,
+   "county": "SOMERSET",
+   "town": "EMBDEN",
+   "customers": 1090,
    "Outages": 2,
    "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "RANGELEY",
-   "customers": 2157,
-   "Outages": 687,
-   "incidents": 30,
-   "EstRest": "12/17/2026 4:30:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "RANGELEY PLT",
-   "customers": 649,
-   "Outages": 488,
-   "incidents": 5,
-   "EstRest": "12/17/2026 4:30:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "STETSONTOWN",
-   "customers": 74,
-   "Outages": 74,
-   "incidents": 2,
-   "EstRest": ""
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "town",
@@ -1054,7 +724,17 @@
    "customers": 442,
    "Outages": 264,
    "incidents": 6,
-   "EstRest": "12/17/2026 9:30:00 PM"
+   "EstRest": "12/18/2026 10:30:00 AM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "RANGELEY PLT",
+   "customers": 649,
+   "Outages": 489,
+   "incidents": 6,
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -1062,9 +742,29 @@
    "county": "FRANKLIN",
    "town": "DALLAS PLT",
    "customers": 544,
-   "Outages": 286,
-   "incidents": 7,
-   "EstRest": "12/17/2026 4:00:00 PM"
+   "Outages": 267,
+   "incidents": 9,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "RANGELEY",
+   "customers": 2157,
+   "Outages": 652,
+   "incidents": 33,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "STETSONTOWN",
+   "customers": 74,
+   "Outages": 74,
+   "incidents": 2,
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -1074,7 +774,7 @@
    "customers": 37,
    "Outages": 37,
    "incidents": 2,
-   "EstRest": ""
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -1082,9 +782,9 @@
    "county": "FRANKLIN",
    "town": "EUSTIS",
    "customers": 935,
-   "Outages": 200,
-   "incidents": 12,
-   "EstRest": ""
+   "Outages": 141,
+   "incidents": 11,
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -1094,7 +794,7 @@
    "customers": 239,
    "Outages": 129,
    "incidents": 5,
-   "EstRest": ""
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -1104,17 +804,7 @@
    "customers": 178,
    "Outages": 83,
    "incidents": 8,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "CARRABASSETT VALLEY",
-   "customers": 2625,
-   "Outages": 57,
-   "incidents": 3,
-   "EstRest": "12/17/2026 4:00:00 PM"
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -1122,309 +812,119 @@
    "county": "FRANKLIN",
    "town": "COBURN GORE",
    "customers": 44,
+   "Outages": 2,
+   "incidents": 2,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "KINGFIELD",
+   "customers": 909,
+   "Outages": 89,
+   "incidents": 5,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "CARRABASSETT VALLEY",
+   "customers": 2625,
+   "Outages": 99,
+   "incidents": 8,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "CARTHAGE",
+   "customers": 346,
+   "Outages": 37,
+   "incidents": 5,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "WELD",
+   "customers": 656,
+   "Outages": 2,
+   "incidents": 2,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "JAY",
+   "customers": 2540,
+   "Outages": 3,
+   "incidents": 1,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "WILTON",
+   "customers": 2332,
+   "Outages": 3,
+   "incidents": 1,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "FARMINGTON",
+   "customers": 4235,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "OXFORD",
-   "town": "WATERFORD",
-   "customers": 1584,
-   "Outages": 822,
-   "incidents": 26,
-   "EstRest": "12/17/2026 6:00:00 PM"
+   "county": "FRANKLIN",
+   "town": "PHILLIPS",
+   "customers": 730,
+   "Outages": 121,
+   "incidents": 18,
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "OXFORD",
-   "town": "STONEHAM",
-   "customers": 370,
-   "Outages": 370,
-   "incidents": 5,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "ALBANY",
-   "customers": 401,
-   "Outages": 401,
-   "incidents": 5,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "LOVELL",
-   "customers": 1419,
-   "Outages": 782,
-   "incidents": 48,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "BETHEL",
-   "customers": 2811,
-   "Outages": 2810,
-   "incidents": 23,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "RUMFORD",
-   "customers": 3635,
-   "Outages": 1131,
-   "incidents": 14,
-   "EstRest": "12/17/2026 9:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "MEXICO",
-   "customers": 1501,
-   "Outages": 299,
-   "incidents": 5,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "BYRON",
-   "customers": 119,
-   "Outages": 119,
+   "county": "FRANKLIN",
+   "town": "MADRID",
+   "customers": 208,
+   "Outages": 36,
    "incidents": 2,
-   "EstRest": ""
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "OXFORD",
-   "town": "ROXBURY",
-   "customers": 478,
-   "Outages": 477,
-   "incidents": 2,
-   "EstRest": ""
+   "county": "FRANKLIN",
+   "town": "AVON",
+   "customers": 292,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "OXFORD",
-   "town": "HANOVER",
-   "customers": 309,
-   "Outages": 308,
-   "incidents": 3,
-   "EstRest": "12/17/2026 9:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "MILTON",
-   "customers": 81,
-   "Outages": 80,
-   "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "WOODSTOCK",
-   "customers": 1127,
-   "Outages": 949,
-   "incidents": 15,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "SUMNER",
-   "customers": 628,
-   "Outages": 369,
-   "incidents": 17,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "WEST PARIS",
-   "customers": 1001,
-   "Outages": 524,
-   "incidents": 15,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "GREENWOOD",
-   "customers": 945,
-   "Outages": 907,
-   "incidents": 16,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "BUCKFIELD",
-   "customers": 1194,
-   "Outages": 20,
-   "incidents": 8,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "HARTFORD",
-   "customers": 788,
-   "Outages": 59,
-   "incidents": 14,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "DENMARK",
-   "customers": 1316,
-   "Outages": 44,
-   "incidents": 2,
-   "EstRest": "12/17/2026 6:30:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "NEWRY",
-   "customers": 1779,
-   "Outages": 1777,
-   "incidents": 13,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "DIXFIELD",
-   "customers": 1342,
-   "Outages": 47,
-   "incidents": 5,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "OTISFIELD",
-   "customers": 1494,
-   "Outages": 34,
-   "incidents": 9,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "PERU",
-   "customers": 1044,
-   "Outages": 991,
-   "incidents": 5,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "CANTON",
-   "customers": 566,
-   "Outages": 417,
-   "incidents": 3,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "PORTER",
-   "customers": 972,
-   "Outages": 142,
-   "incidents": 5,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "HIRAM",
-   "customers": 1123,
-   "Outages": 103,
-   "incidents": 10,
-   "EstRest": "12/17/2026 6:00:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "FRYEBURG",
-   "customers": 2466,
-   "Outages": 77,
-   "incidents": 3,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "STOW",
-   "customers": 274,
-   "Outages": 55,
-   "incidents": 4,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "ANDOVER",
-   "customers": 704,
-   "Outages": 703,
-   "incidents": 4,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "MASON",
-   "customers": 54,
-   "Outages": 54,
-   "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "GILEAD",
-   "customers": 176,
-   "Outages": 176,
-   "incidents": 3,
-   "EstRest": ""
+   "county": "FRANKLIN",
+   "town": "STRONG",
+   "customers": 756,
+   "Outages": 4,
+   "incidents": 1,
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -1434,7 +934,7 @@
    "customers": 91,
    "Outages": 92,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -1444,17 +944,7 @@
    "customers": 73,
    "Outages": 73,
    "incidents": 2,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "MAGALLOWAY PLT",
-   "customers": 75,
-   "Outages": 75,
-   "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -1464,17 +954,17 @@
    "customers": 12,
    "Outages": 12,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
    "county": "OXFORD",
-   "town": "BROWNFIELD",
-   "customers": 1210,
-   "Outages": 259,
-   "incidents": 22,
-   "EstRest": "12/17/2026 6:00:00 PM"
+   "town": "MAGALLOWAY PLT",
+   "customers": 75,
+   "Outages": 75,
+   "incidents": 1,
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -1484,7 +974,167 @@
    "customers": 1,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "FRYEBURG",
+   "customers": 2466,
+   "Outages": 85,
+   "incidents": 5,
+   "EstRest": "12/19/2026 6:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "STOW",
+   "customers": 274,
+   "Outages": 55,
+   "incidents": 4,
+   "EstRest": "12/19/2026 6:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "ANDOVER",
+   "customers": 704,
+   "Outages": 21,
+   "incidents": 2,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "RUMFORD",
+   "customers": 3635,
+   "Outages": 973,
+   "incidents": 17,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "BETHEL",
+   "customers": 2811,
+   "Outages": 2811,
+   "incidents": 24,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "GREENWOOD",
+   "customers": 945,
+   "Outages": 689,
+   "incidents": 12,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "MASON",
+   "customers": 54,
+   "Outages": 54,
+   "incidents": 2,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "GILEAD",
+   "customers": 176,
+   "Outages": 176,
+   "incidents": 3,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "NEWRY",
+   "customers": 1779,
+   "Outages": 1777,
+   "incidents": 13,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "HANOVER",
+   "customers": 309,
+   "Outages": 307,
+   "incidents": 2,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "ALBANY",
+   "customers": 401,
+   "Outages": 401,
+   "incidents": 5,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "WOODSTOCK",
+   "customers": 1127,
+   "Outages": 624,
+   "incidents": 19,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "BROWNFIELD",
+   "customers": 1210,
+   "Outages": 156,
+   "incidents": 23,
+   "EstRest": "12/19/2026 6:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "HIRAM",
+   "customers": 1123,
+   "Outages": 26,
+   "incidents": 3,
+   "EstRest": "12/19/2026 6:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "WATERFORD",
+   "customers": 1584,
+   "Outages": 855,
+   "incidents": 28,
+   "EstRest": "12/19/2026 6:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "STONEHAM",
+   "customers": 370,
+   "Outages": 370,
+   "incidents": 5,
+   "EstRest": "12/19/2026 6:00:00 PM"
   },
   {
    "level": "town",
@@ -1492,29 +1142,29 @@
    "county": "OXFORD",
    "town": "SWEDEN",
    "customers": 412,
-   "Outages": 104,
-   "incidents": 8,
-   "EstRest": "12/17/2026 6:00:00 PM"
+   "Outages": 105,
+   "incidents": 9,
+   "EstRest": "12/19/2026 6:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
    "county": "OXFORD",
-   "town": "HEBRON",
-   "customers": 602,
-   "Outages": 33,
-   "incidents": 1,
-   "EstRest": "12/17/2026 4:00:00 PM"
+   "town": "LOVELL",
+   "customers": 1419,
+   "Outages": 754,
+   "incidents": 49,
+   "EstRest": "12/19/2026 6:00:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
    "county": "OXFORD",
-   "town": "NORWAY",
-   "customers": 3532,
-   "Outages": 193,
-   "incidents": 22,
-   "EstRest": "12/17/2026 6:00:00 PM"
+   "town": "MILTON",
+   "customers": 81,
+   "Outages": 80,
+   "incidents": 2,
+   "EstRest": "12/19/2026 8:00:00 PM"
   },
   {
    "level": "town",
@@ -1522,24 +1172,164 @@
    "county": "OXFORD",
    "town": "OXFORD",
    "customers": 2877,
+   "Outages": 4,
+   "incidents": 4,
+   "EstRest": "12/19/2026 6:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "NORWAY",
+   "customers": 3532,
+   "Outages": 92,
+   "incidents": 21,
+   "EstRest": "12/19/2026 6:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "OTISFIELD",
+   "customers": 1494,
+   "Outages": 4,
+   "incidents": 1,
+   "EstRest": "12/19/2026 6:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "MEXICO",
+   "customers": 1501,
+   "Outages": 300,
+   "incidents": 6,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "ROXBURY",
+   "customers": 478,
+   "Outages": 138,
+   "incidents": 1,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "BYRON",
+   "customers": 119,
+   "Outages": 105,
+   "incidents": 1,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "SUMNER",
+   "customers": 628,
+   "Outages": 364,
+   "incidents": 16,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "WEST PARIS",
+   "customers": 1001,
+   "Outages": 524,
+   "incidents": 15,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "BUCKFIELD",
+   "customers": 1194,
+   "Outages": 9,
+   "incidents": 7,
+   "EstRest": "12/18/2026 12:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "DIXFIELD",
+   "customers": 1342,
+   "Outages": 47,
+   "incidents": 5,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "DENMARK",
+   "customers": 1316,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": ""
+   "EstRest": "12/18/2026 6:30:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "PERU",
+   "customers": 1044,
+   "Outages": 380,
+   "incidents": 4,
+   "EstRest": "12/19/2026 8:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "HARTFORD",
+   "customers": 788,
+   "Outages": 13,
+   "incidents": 12,
+   "EstRest": "12/18/2026 12:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "CANTON",
+   "customers": 566,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/17/2026 6:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "PORTER",
+   "customers": 972,
+   "Outages": 8,
+   "incidents": 5,
+   "EstRest": "12/18/2026 11:00:00 PM"
   },
   {
    "level": "street",
    "opco": "CMP",
-   "county": "SAGADAHOC",
-   "town": "BOWDOIN",
-   "hamlet": "BOWDOIN",
-   "street": "LITCHFIELD RD",
-   "customers": 31,
+   "county": "KNOX",
+   "town": "OWLS HEAD",
+   "hamlet": "OWLS HEAD",
+   "street": "DYER POINT RD",
+   "customers": 7,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
+   "EstRest": "12/17/2026 7:15:00 PM",
+   "crewstatus": "ENRT ",
    "cause": "",
-   "incidentnumber": "004EKV"
+   "incidentnumber": "004FZB"
   },
   {
    "level": "street",
@@ -1551,8 +1341,8 @@
    "customers": 30,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
+   "EstRest": "12/17/2026 7:00:00 PM",
+   "crewstatus": "ENRT ",
    "cause": "",
    "incidentnumber": "004E6M"
   },
@@ -1560,91 +1350,61 @@
    "level": "street",
    "opco": "CMP",
    "county": "ANDROSCOGGIN",
-   "town": "AUBURN",
-   "hamlet": "AUBURN",
-   "street": "PERKINS RIDGE RD",
-   "customers": 58,
+   "town": "LEWISTON",
+   "hamlet": "LEWISTON",
+   "street": "BRADBURY RD",
+   "customers": 16,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/18/2026 12:00:00 PM",
+   "crewstatus": "     ",
+   "cause": "",
+   "incidentnumber": "004FZ9"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "KENNEBEC",
+   "town": "CHINA",
+   "hamlet": "CHINA",
+   "street": "FIRE RD",
+   "customers": 88,
    "Outages": 1,
    "incidents": 1,
    "EstRest": "",
    "crewstatus": "     ",
    "cause": "",
-   "incidentnumber": "004DWH"
+   "incidentnumber": "004FYZ"
   },
   {
    "level": "street",
    "opco": "CMP",
-   "county": "ANDROSCOGGIN",
-   "town": "MINOT",
-   "hamlet": "MINOT",
-   "street": "MARSTON HILL RD",
-   "customers": 38,
+   "county": "KENNEBEC",
+   "town": "WAYNE",
+   "hamlet": "WAYNE",
+   "street": "HOUSE RD",
+   "customers": 10,
    "Outages": 1,
    "incidents": 1,
    "EstRest": "",
    "crewstatus": "     ",
    "cause": "",
-   "incidentnumber": "004EHO"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "PENOBSCOT",
-   "town": "ETNA",
-   "hamlet": "ETNA",
-   "street": "DYER RD",
-   "customers": 3,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "DISP ",
-   "cause": "",
-   "incidentnumber": "004FSQ"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "PENOBSCOT",
-   "town": "HERMON",
-   "hamlet": "HERMON",
-   "street": "FULLER RD",
-   "customers": 257,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004F60"
+   "incidentnumber": "004FYX"
   },
   {
    "level": "street",
    "opco": "CMP",
    "county": "LINCOLN",
-   "town": "BRISTOL",
-   "hamlet": "BRISTOL",
-   "street": "LEWIS LN",
-   "customers": 1,
+   "town": "SOMERVILLE PLT",
+   "hamlet": "SOMERVILLE PLT",
+   "street": "HEWETT RD",
+   "customers": 17,
    "Outages": 1,
    "incidents": 1,
    "EstRest": "",
-   "crewstatus": "DISP ",
+   "crewstatus": "     ",
    "cause": "",
-   "incidentnumber": "004DVK"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "LINCOLN",
-   "town": "DRESDEN",
-   "hamlet": "DRESDEN",
-   "street": "KOHLER RD",
-   "customers": 6,
-   "Outages": 3,
-   "incidents": 1,
-   "EstRest": "12/17/2026 9:00:00 PM",
-   "crewstatus": "ONST ",
-   "cause": "Tree",
-   "incidentnumber": "004EUZ"
+   "incidentnumber": "004FZ2"
   },
   {
    "level": "street",
@@ -1652,119 +1412,14 @@
    "county": "LINCOLN",
    "town": "WISCASSET",
    "hamlet": "WISCASSET",
-   "street": "OLD BATH RD",
-   "customers": 89,
-   "Outages": 20,
+   "street": "WESTVIEW DR",
+   "customers": 8,
+   "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/17/2026 4:30:00 PM",
+   "EstRest": "",
    "crewstatus": "DISP ",
-   "cause": "Tree",
-   "incidentnumber": "004EAJ"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "PISCATAQUIS",
-   "town": "GUILFORD",
-   "hamlet": "GUILFORD",
-   "street": "JOHNSON RD",
-   "customers": 2,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
    "cause": "",
-   "incidentnumber": "004EOK"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "PISCATAQUIS",
-   "town": "ELLIOTSVILLE",
-   "hamlet": "ELLIOTSVILLE",
-   "street": "LLOYD LN",
-   "customers": 2,
-   "Outages": 2,
-   "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004EYL"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "KNOX",
-   "town": "CAMDEN",
-   "hamlet": "CAMDEN",
-   "street": "BARNTOWN RD",
-   "customers": 1,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "12/17/2026 4:30:00 PM",
-   "crewstatus": "ONST ",
-   "cause": "",
-   "incidentnumber": "004ETA"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "KENNEBEC",
-   "town": "MANCHESTER",
-   "hamlet": "MANCHESTER",
-   "street": "MEADOW HILL RD",
-   "customers": 38,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004F8C"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "KENNEBEC",
-   "town": "MOUNT VERNON",
-   "hamlet": "MOUNT VERNON",
-   "street": "TEABERRY LN",
-   "customers": 20,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004FP5"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "KENNEBEC",
-   "town": "FAYETTE",
-   "hamlet": "FAYETTE",
-   "street": "ANDIES DR",
-   "customers": 2,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004FF4"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "KENNEBEC",
-   "town": "WINSLOW",
-   "hamlet": "WINSLOW",
-   "street": "MARIE ST",
-   "customers": 29,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004FWH"
+   "incidentnumber": "004FZI"
   },
   {
    "level": "street",
@@ -1772,44 +1427,89 @@
    "county": "WALDO",
    "town": "BELFAST",
    "hamlet": "BELFAST",
-   "street": "BACK SEARSPORT RD",
-   "customers": 60,
-   "Outages": 54,
+   "street": "PATTERSON HILL RD",
+   "customers": 50,
+   "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/17/2026 4:30:00 PM",
-   "crewstatus": "ONST ",
+   "EstRest": "12/17/2026 8:30:00 PM",
+   "crewstatus": "     ",
    "cause": "",
-   "incidentnumber": "004ETA"
+   "incidentnumber": "004G3I"
   },
   {
    "level": "street",
    "opco": "CMP",
-   "county": "WALDO",
-   "town": "SWANVILLE",
-   "hamlet": "SWANVILLE",
-   "street": "NICKERSON RD",
-   "customers": 46,
-   "Outages": 18,
+   "county": "PENOBSCOT",
+   "town": "CARMEL",
+   "hamlet": "CARMEL",
+   "street": "FIVE RD",
+   "customers": 78,
+   "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/17/2026 4:30:00 PM",
-   "crewstatus": "ONST ",
+   "EstRest": "",
+   "crewstatus": "     ",
    "cause": "",
-   "incidentnumber": "004ETA"
+   "incidentnumber": "004G3B"
   },
   {
    "level": "street",
    "opco": "CMP",
-   "county": "WALDO",
-   "town": "SEARSPORT",
-   "hamlet": "SEARSPORT",
-   "street": "CAMPGROUND RD",
+   "county": "PISCATAQUIS",
+   "town": "DOVER-FOXCROFT",
+   "hamlet": "DOVER-FOXCROFT",
+   "street": "BANGOR RD",
+   "customers": 74,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM",
+   "crewstatus": "     ",
+   "cause": "",
+   "incidentnumber": "004ESU"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "PISCATAQUIS",
+   "town": "ABBOT",
+   "hamlet": "ABBOT",
+   "street": "BEAVER BOG LN",
+   "customers": 15,
+   "Outages": 15,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM",
+   "crewstatus": "ONST ",
+   "cause": "",
+   "incidentnumber": "004EQN"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "PISCATAQUIS",
+   "town": "WELLINGTON",
+   "hamlet": "WELLINGTON",
+   "street": "HARMONY RD",
+   "customers": 19,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM",
+   "crewstatus": "INCP ",
+   "cause": "",
+   "incidentnumber": "004F82"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "PISCATAQUIS",
+   "town": "BIG MOOSE TWP",
+   "hamlet": "BIG MOOSE TWP",
+   "street": "WILSON CAMP RD",
    "customers": 3,
-   "Outages": 3,
+   "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/17/2026 4:30:00 PM",
-   "crewstatus": "ONST ",
+   "EstRest": "12/18/2026 11:00:00 PM",
+   "crewstatus": "     ",
    "cause": "",
-   "incidentnumber": "004ETA"
+   "incidentnumber": "004G1F"
   },
   {
    "level": "street",
@@ -1821,7 +1521,7 @@
    "customers": 2,
    "Outages": 2,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/18/2026 11:00:00 PM",
    "crewstatus": "     ",
    "cause": "",
    "incidentnumber": "004F00"
@@ -1836,10 +1536,40 @@
    "customers": 25,
    "Outages": 3,
    "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
+   "EstRest": "12/18/2026 11:00:00 PM",
+   "crewstatus": "DISP ",
    "cause": "",
    "incidentnumber": "004DLQ"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "YORK",
+   "town": "SACO",
+   "hamlet": "SACO",
+   "street": "SMITH LN",
+   "customers": 82,
+   "Outages": 68,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004FPW"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "YORK",
+   "town": "LIMERICK",
+   "hamlet": "LIMERICK",
+   "street": "PATTERSON RD",
+   "customers": 37,
+   "Outages": 2,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM",
+   "crewstatus": "     ",
+   "cause": "",
+   "incidentnumber": "004EGO"
   },
   {
    "level": "street",
@@ -1851,8 +1581,8 @@
    "customers": 95,
    "Outages": 6,
    "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
+   "EstRest": "12/18/2026 11:00:00 PM",
+   "crewstatus": "DISP ",
    "cause": "",
    "incidentnumber": "004FAY"
   },
@@ -1860,61 +1590,91 @@
    "level": "street",
    "opco": "CMP",
    "county": "YORK",
-   "town": "YORK",
-   "hamlet": "YORK",
-   "street": "OLD CHASES POND RD",
-   "customers": 4,
-   "Outages": 3,
-   "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004EZX"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "BRIDGTON",
-   "hamlet": "BRIDGTON",
-   "street": "EVERGREEN RD",
-   "customers": 10,
-   "Outages": 10,
-   "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004F79"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "FREEPORT",
-   "hamlet": "FREEPORT",
-   "street": "DESERT RD",
-   "customers": 52,
+   "town": "KITTERY",
+   "hamlet": "KITTERY",
+   "street": "WILSON RD",
+   "customers": 63,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "DISP ",
+   "EstRest": "12/18/2026 11:00:00 PM",
+   "crewstatus": "     ",
    "cause": "",
-   "incidentnumber": "004E8Y"
+   "incidentnumber": "004DK2"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "YORK",
+   "town": "CORNISH",
+   "hamlet": "CORNISH",
+   "street": "OLD HIGH RD",
+   "customers": 18,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM",
+   "crewstatus": "     ",
+   "cause": "Tree",
+   "incidentnumber": "004FPC"
   },
   {
    "level": "street",
    "opco": "CMP",
    "county": "CUMBERLAND",
-   "town": "GORHAM",
-   "hamlet": "GORHAM",
-   "street": "NORTH ST",
+   "town": "RAYMOND",
+   "hamlet": "RAYMOND",
+   "street": "KINGSLEY RD",
+   "customers": 6,
+   "Outages": 3,
+   "incidents": 1,
+   "EstRest": "12/19/2026 6:00:00 PM",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004E4L"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "CAPE ELIZABETH",
+   "hamlet": "CAPE ELIZABETH",
+   "street": "BOWERY BEACH RD",
    "customers": 26,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/17/2026 4:30:00 PM",
+   "EstRest": "12/17/2026 7:45:00 PM",
+   "crewstatus": "ENRT ",
+   "cause": "",
+   "incidentnumber": "004FZE"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "SEBAGO",
+   "hamlet": "SEBAGO",
+   "street": "SEBAGO RD",
+   "customers": 181,
+   "Outages": 105,
+   "incidents": 1,
+   "EstRest": "12/17/2026 11:00:00 PM",
+   "crewstatus": "ONST ",
+   "cause": "",
+   "incidentnumber": "004FSK"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "STANDISH",
+   "hamlet": "STANDISH",
+   "street": "SANDY COVE RD",
+   "customers": 26,
+   "Outages": 26,
+   "incidents": 1,
+   "EstRest": "12/17/2026 9:00:00 PM",
    "crewstatus": "ONST ",
    "cause": "Tree",
-   "incidentnumber": "004F5W"
+   "incidentnumber": "004FT3"
   },
   {
    "level": "street",
@@ -1926,7 +1686,7 @@
    "customers": 26,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/18/2026 11:00:00 PM",
    "crewstatus": "     ",
    "cause": "",
    "incidentnumber": "004DM7"
@@ -1937,11 +1697,11 @@
    "county": "SOMERSET",
    "town": "EAST MOXIE",
    "hamlet": "EAST MOXIE",
-   "street": "LAKE MOXIE RD",
-   "customers": 6,
-   "Outages": 7,
+   "street": "INDIAN POND RD",
+   "customers": 2,
+   "Outages": 2,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/18/2026 11:00:00 PM",
    "crewstatus": "DISP ",
    "cause": "",
    "incidentnumber": "004DZ9"
@@ -1956,7 +1716,7 @@
    "customers": 25,
    "Outages": 25,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/18/2026 11:00:00 PM",
    "crewstatus": "DISP ",
    "cause": "",
    "incidentnumber": "004DZ9"
@@ -1971,25 +1731,10 @@
    "customers": 45,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/19/2026 8:00:00 PM",
    "crewstatus": "     ",
    "cause": "",
    "incidentnumber": "004F84"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "SOMERSET",
-   "town": "ANSON",
-   "hamlet": "ANSON",
-   "street": "HORSEBACK RD",
-   "customers": 38,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "DISP ",
-   "cause": "",
-   "incidentnumber": "004FLK"
   },
   {
    "level": "street",
@@ -2001,8 +1746,8 @@
    "customers": 13,
    "Outages": 13,
    "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
+   "EstRest": "12/17/2026 10:00:00 PM",
+   "crewstatus": "DISP ",
    "cause": "",
    "incidentnumber": "004DTU"
   },
@@ -2013,10 +1758,10 @@
    "town": "SMITHFIELD",
    "hamlet": "SMITHFIELD",
    "street": "E POND RD",
-   "customers": 62,
+   "customers": 63,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/18/2026 11:00:00 PM",
    "crewstatus": "     ",
    "cause": "",
    "incidentnumber": "004DUP"
@@ -2031,7 +1776,7 @@
    "customers": 24,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/18/2026 11:00:00 PM",
    "crewstatus": "     ",
    "cause": "",
    "incidentnumber": "004EGY"
@@ -2040,31 +1785,61 @@
    "level": "street",
    "opco": "CMP",
    "county": "SOMERSET",
-   "town": "ATHENS",
-   "hamlet": "ATHENS",
-   "street": "FOX HILL RD",
-   "customers": 50,
+   "town": "TAUNTON-RAYNHAM",
+   "hamlet": "TAUNTON-RAYNHAM",
+   "street": "ROCKWOOD RD",
+   "customers": 14,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/18/2026 11:00:00 PM",
    "crewstatus": "     ",
    "cause": "",
-   "incidentnumber": "004FEG"
+   "incidentnumber": "004G1K"
   },
   {
    "level": "street",
    "opco": "CMP",
    "county": "SOMERSET",
-   "town": "BINGHAM",
-   "hamlet": "BINGHAM",
-   "street": "BINGHAM RD",
-   "customers": 29,
+   "town": "SANDBAR TRACT TWP",
+   "hamlet": "SANDBAR TRACT TWP",
+   "street": "WATSON ISLAND RD",
+   "customers": 3,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/18/2026 11:00:00 PM",
    "crewstatus": "     ",
    "cause": "",
-   "incidentnumber": "004F8E"
+   "incidentnumber": "004G0T"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "SOMERSET",
+   "town": "CANAAN",
+   "hamlet": "CANAAN",
+   "street": "LANCASTER RD",
+   "customers": 9,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/18/2026 11:00:00 PM",
+   "crewstatus": "     ",
+   "cause": "",
+   "incidentnumber": "004FYQ"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "JAY",
+   "hamlet": "JAY",
+   "street": "BROOK TRL",
+   "customers": 3,
+   "Outages": 3,
+   "incidents": 1,
+   "EstRest": "12/19/2026 8:00:00 PM",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004G03"
   },
   {
    "level": "street",
@@ -2076,10 +1851,25 @@
    "customers": 43,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/19/2026 8:00:00 PM",
    "crewstatus": "     ",
    "cause": "",
    "incidentnumber": "004F6U"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "FARMINGTON",
+   "hamlet": "FARMINGTON",
+   "street": "WHITTIER RD",
+   "customers": 58,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/19/2026 8:00:00 PM",
+   "crewstatus": "     ",
+   "cause": "",
+   "incidentnumber": "004G12"
   },
   {
    "level": "street",
@@ -2091,7 +1881,7 @@
    "customers": 20,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/19/2026 8:00:00 PM",
    "crewstatus": "     ",
    "cause": "",
    "incidentnumber": "004F8K"
@@ -2106,7 +1896,7 @@
    "customers": 2,
    "Outages": 2,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/19/2026 8:00:00 PM",
    "crewstatus": "     ",
    "cause": "",
    "incidentnumber": "004F3X"
@@ -2114,44 +1904,14 @@
   {
    "level": "street",
    "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "COBURN GORE",
-   "hamlet": "COBURN GORE",
-   "street": "TIMBERLAND LN",
-   "customers": 1,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004EVT"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
    "county": "OXFORD",
    "town": "LINCOLN PLT",
    "hamlet": "LINCOLN PLT",
-   "street": "WILSONS MILL RD",
+   "street": "SALTMARSH RD",
    "customers": 1,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "DISP ",
-   "cause": "",
-   "incidentnumber": "004DRA"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "MAGALLOWAY PLT",
-   "hamlet": "MAGALLOWAY PLT",
-   "street": "STURTEVANT POND RD",
-   "customers": 14,
-   "Outages": 14,
-   "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/19/2026 8:00:00 PM",
    "crewstatus": "DISP ",
    "cause": "",
    "incidentnumber": "004DRA"
@@ -2162,14 +1922,29 @@
    "county": "OXFORD",
    "town": "LOWER CUPSUPTIC",
    "hamlet": "LOWER CUPSUPTIC",
-   "street": "COLDBROOK RD",
-   "customers": 1,
-   "Outages": 1,
+   "street": "WILSONS MILLS RD",
+   "customers": 2,
+   "Outages": 2,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/19/2026 8:00:00 PM",
    "crewstatus": "DISP ",
    "cause": "",
    "incidentnumber": "004DZZ"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "MAGALLOWAY PLT",
+   "hamlet": "MAGALLOWAY PLT",
+   "street": "STURTEVANT POND LN",
+   "customers": 1,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/19/2026 8:00:00 PM",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004DRA"
   },
   {
    "level": "street",
@@ -2181,7 +1956,7 @@
    "customers": 1,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/19/2026 8:00:00 PM",
    "crewstatus": "DISP ",
    "cause": "",
    "incidentnumber": "004DRA"
@@ -2190,31 +1965,76 @@
    "level": "street",
    "opco": "CMP",
    "county": "OXFORD",
-   "town": "HEBRON",
-   "hamlet": "HEBRON",
-   "street": "MARSHALL POND RD",
-   "customers": 15,
-   "Outages": 15,
+   "town": "OTISFIELD",
+   "hamlet": "OTISFIELD",
+   "street": "PEACO HILL RD",
+   "customers": 23,
+   "Outages": 3,
    "incidents": 1,
-   "EstRest": "12/17/2026 4:00:00 PM",
-   "crewstatus": "ONST ",
-   "cause": "Tree",
-   "incidentnumber": "004EBI"
+   "EstRest": "12/19/2026 6:00:00 PM",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004DY0"
   },
   {
    "level": "street",
    "opco": "CMP",
    "county": "OXFORD",
-   "town": "OXFORD",
-   "hamlet": "OXFORD",
-   "street": "GORE RD",
-   "customers": 39,
+   "town": "ROXBURY",
+   "hamlet": "ROXBURY",
+   "street": "N HILLSIDE ST",
+   "customers": 2,
+   "Outages": 2,
+   "incidents": 1,
+   "EstRest": "12/19/2026 8:00:00 PM",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004DQ4"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "BYRON",
+   "hamlet": "BYRON",
+   "street": "SWIFT RIVER RD",
+   "customers": 56,
+   "Outages": 57,
+   "incidents": 1,
+   "EstRest": "12/19/2026 8:00:00 PM",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004DQ4"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "DENMARK",
+   "hamlet": "DENMARK",
+   "street": "TOWER RD",
+   "customers": 2,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
+   "EstRest": "12/18/2026 6:30:00 PM",
+   "crewstatus": "DISP ",
+   "cause": "Tree",
+   "incidentnumber": "004E24"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "CANTON",
+   "hamlet": "CANTON",
+   "street": "TURNER ST",
+   "customers": 24,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/17/2026 6:00:00 PM",
    "crewstatus": "     ",
    "cause": "",
-   "incidentnumber": "004FN0"
+   "incidentnumber": "004FPU"
   }
  ]
 }
