@@ -1,47 +1,105 @@
 {
- "lastUpdated": "2026-12-20 01:47:32",
+ "lastUpdated": "2026-12-20 08:00:52",
  "totals": {
   "customers": 690932,
-  "outages": 148,
-  "incidents": 3
+  "outages": 15,
+  "incidents": 5
  },
  "southport": null,
- "lincolnCounty": null,
+ "lincolnCounty": {
+  "level": "county",
+  "opco": "CMP",
+  "county": "LINCOLN",
+  "customers": 29109,
+  "Outages": 8,
+  "incidents": 1,
+  "EstRest": "12/20/2026 9:30:00 AM"
+ },
  "towns": [
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "LINCOLN",
+   "town": "WALDOBORO",
+   "customers": 3213,
+   "Outages": 8,
+   "incidents": 1,
+   "EstRest": "12/20/2026 9:30:00 AM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "ANDROSCOGGIN",
+   "town": "DURHAM",
+   "customers": 1972,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/20/2026 10:00:00 AM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "YORK",
+   "town": "YORK",
+   "customers": 11320,
+   "Outages": 4,
+   "incidents": 1,
+   "EstRest": "12/20/2026 9:30:00 AM"
+  },
   {
    "level": "town",
    "opco": "CMP",
    "county": "FRANKLIN",
    "town": "STETSONTOWN",
    "customers": 74,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": ""
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "PORTLAND",
-   "customers": 41143,
-   "Outages": 147,
+   "Outages": 2,
    "incidents": 2,
-   "EstRest": "12/20/2026 3:15:00 AM"
+   "EstRest": ""
   },
   {
    "level": "street",
    "opco": "CMP",
-   "county": "FRANKLIN",
-   "town": "STETSONTOWN",
-   "hamlet": "STETSONTOWN",
-   "street": "KENNEBEGO RIVER RD",
-   "customers": 1,
+   "county": "LINCOLN",
+   "town": "WALDOBORO",
+   "hamlet": "WALDOBORO",
+   "street": "MAIN ST",
+   "customers": 93,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "",
-   "crewstatus": "     ",
+   "EstRest": "12/20/2026 9:30:00 AM",
+   "crewstatus": "DISP ",
    "cause": "",
-   "incidentnumber": "004H27"
+   "incidentnumber": "004H43"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "ANDROSCOGGIN",
+   "town": "DURHAM",
+   "hamlet": "DURHAM",
+   "street": "N DURHAM RD",
+   "customers": 6,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/20/2026 10:00:00 AM",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004H46"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "YORK",
+   "town": "YORK",
+   "hamlet": "YORK",
+   "street": "MOUNTAIN RD",
+   "customers": 110,
+   "Outages": 2,
+   "incidents": 1,
+   "EstRest": "12/20/2026 9:30:00 AM",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004H41"
   }
  ]
 }
