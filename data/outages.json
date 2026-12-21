@@ -1,11 +1,147 @@
 {
- "lastUpdated": "2026-12-21 01:02:35",
+ "lastUpdated": "2026-12-21 10:19:15",
  "totals": {
   "customers": 690934,
-  "outages": 0,
-  "incidents": 0
+  "outages": 29,
+  "incidents": 7
  },
  "southport": null,
  "lincolnCounty": null,
- "towns": []
+ "towns": [
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "KNOX",
+   "town": "ST GEORGE",
+   "customers": 2431,
+   "Outages": 3,
+   "incidents": 1,
+   "EstRest": "12/21/2026 12:15:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "KNOX",
+   "town": "CUSHING",
+   "customers": 1120,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/21/2026 11:15:00 AM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "KNOX",
+   "town": "UNION",
+   "customers": 1563,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/21/2026 10:45:00 AM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "WALDO",
+   "town": "LINCOLNVILLE",
+   "customers": 1942,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/21/2026 12:15:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "CARRABASSETT VALLEY",
+   "customers": 2625,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/21/2026 12:45:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "LOVELL",
+   "customers": 1419,
+   "Outages": 22,
+   "incidents": 2,
+   "EstRest": "12/21/2026 12:15:00 PM"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "KNOX",
+   "town": "ST GEORGE",
+   "hamlet": "ST GEORGE",
+   "street": "SPRUCE LN",
+   "customers": 11,
+   "Outages": 2,
+   "incidents": 1,
+   "EstRest": "12/21/2026 12:15:00 PM",
+   "crewstatus": "ONST ",
+   "cause": "",
+   "incidentnumber": "004H9E"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "KNOX",
+   "town": "CUSHING",
+   "hamlet": "CUSHING",
+   "street": "KILLERAN LN",
+   "customers": 34,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/21/2026 11:15:00 AM",
+   "crewstatus": "ACKN ",
+   "cause": "",
+   "incidentnumber": "004H8S"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "KNOX",
+   "town": "UNION",
+   "hamlet": "UNION",
+   "street": "POUND HILL RD",
+   "customers": 8,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/21/2026 10:45:00 AM",
+   "crewstatus": "ONST ",
+   "cause": "",
+   "incidentnumber": "004H8D"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "WALDO",
+   "town": "LINCOLNVILLE",
+   "hamlet": "LINCOLNVILLE",
+   "street": "LANNING LN",
+   "customers": 2,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/21/2026 12:15:00 PM",
+   "crewstatus": "ACKN ",
+   "cause": "",
+   "incidentnumber": "004H9K"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "FRANKLIN",
+   "town": "CARRABASSETT VALLEY",
+   "hamlet": "CARRABASSETT VALLEY",
+   "street": "MARAY RD",
+   "customers": 4,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/21/2026 12:45:00 PM",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004H83"
+  }
+ ]
 }
