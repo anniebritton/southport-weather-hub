@@ -1,37 +1,11 @@
 {
- "lastUpdated": "2026-12-22 17:43:29",
+ "lastUpdated": "2026-12-22 22:03:29",
  "totals": {
   "customers": 691018,
-  "outages": 34,
-  "incidents": 1
+  "outages": 0,
+  "incidents": 0
  },
  "southport": null,
  "lincolnCounty": null,
- "towns": [
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "LOVELL",
-   "customers": 1419,
-   "Outages": 34,
-   "incidents": 1,
-   "EstRest": "12/22/2026 7:15:00 PM"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "LOVELL",
-   "hamlet": "LOVELL",
-   "street": "TIMBER BAY RD",
-   "customers": 7,
-   "Outages": 7,
-   "incidents": 1,
-   "EstRest": "12/22/2026 7:15:00 PM",
-   "crewstatus": "ENRT ",
-   "cause": "",
-   "incidentnumber": "004HIH"
-  }
- ]
+ "towns": []
 }
