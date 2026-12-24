@@ -1,9 +1,9 @@
 {
- "lastUpdated": "2026-12-23 16:56:49",
+ "lastUpdated": "2026-12-23 21:37:21",
  "totals": {
-  "customers": 691018,
-  "outages": 7,
-  "incidents": 4
+  "customers": 691027,
+  "outages": 123,
+  "incidents": 6
  },
  "southport": null,
  "lincolnCounty": null,
@@ -11,32 +11,32 @@
   {
    "level": "town",
    "opco": "CMP",
-   "county": "WALDO",
-   "town": "FRANKFORT",
-   "customers": 683,
-   "Outages": 1,
+   "county": "CUMBERLAND",
+   "town": "SEBAGO",
+   "customers": 1844,
+   "Outages": 6,
    "incidents": 1,
-   "EstRest": "12/23/2026 5:30:00 PM"
+   "EstRest": "12/23/2026 10:00:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "WESTBROOK",
+   "customers": 11021,
+   "Outages": 16,
+   "incidents": 1,
+   "EstRest": "12/23/2026 11:30:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
    "county": "OXFORD",
-   "town": "BETHEL",
-   "customers": 2811,
-   "Outages": 3,
+   "town": "RUMFORD",
+   "customers": 3635,
+   "Outages": 80,
    "incidents": 1,
-   "EstRest": "12/23/2026 6:45:00 PM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "PERU",
-   "customers": 1044,
-   "Outages": 2,
-   "incidents": 1,
-   "EstRest": "12/23/2026 8:15:00 PM"
+   "EstRest": "12/23/2026 11:15:00 PM"
   },
   {
    "level": "town",
@@ -46,52 +46,72 @@
    "customers": 1501,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/23/2026 5:45:00 PM"
+   "EstRest": ""
   },
   {
-   "level": "street",
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "WOODSTOCK",
+   "customers": 1127,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": ""
+  },
+  {
+   "level": "town",
    "opco": "CMP",
    "county": "WALDO",
-   "town": "FRANKFORT",
-   "hamlet": "FRANKFORT",
-   "street": "OLD BELFAST RD",
-   "customers": 46,
-   "Outages": 1,
+   "town": "BELMONT",
+   "customers": 556,
+   "Outages": 19,
    "incidents": 1,
-   "EstRest": "12/23/2026 5:30:00 PM",
-   "crewstatus": "ONST ",
-   "cause": "",
-   "incidentnumber": "004HMN"
+   "EstRest": "12/23/2026 11:00:00 PM"
   },
   {
    "level": "street",
    "opco": "CMP",
-   "county": "OXFORD",
-   "town": "BETHEL",
-   "hamlet": "BETHEL",
-   "street": "E BETHEL RD",
-   "customers": 113,
-   "Outages": 3,
+   "county": "CUMBERLAND",
+   "town": "SEBAGO",
+   "hamlet": "SEBAGO",
+   "street": "HANCOCK POND RD",
+   "customers": 108,
+   "Outages": 6,
    "incidents": 1,
-   "EstRest": "12/23/2026 6:45:00 PM",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004HN6"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "OXFORD",
-   "town": "PERU",
-   "hamlet": "PERU",
-   "street": "AUBURN RD",
-   "customers": 114,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "12/23/2026 8:15:00 PM",
+   "EstRest": "12/23/2026 10:00:00 PM",
    "crewstatus": "ONST ",
    "cause": "Equipment Interruption",
-   "incidentnumber": "004HLI"
+   "incidentnumber": "004HO5"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "CUMBERLAND",
+   "town": "WESTBROOK",
+   "hamlet": "WESTBROOK",
+   "street": "OLIVE ST",
+   "customers": 4,
+   "Outages": 4,
+   "incidents": 1,
+   "EstRest": "12/23/2026 11:30:00 PM",
+   "crewstatus": "ONST ",
+   "cause": "Equipment Interruption",
+   "incidentnumber": "004HNY"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "RUMFORD",
+   "hamlet": "RUMFORD",
+   "street": "ISTHMUS RD",
+   "customers": 69,
+   "Outages": 39,
+   "incidents": 1,
+   "EstRest": "12/23/2026 11:15:00 PM",
+   "crewstatus": "ONST ",
+   "cause": "",
+   "incidentnumber": "004HOE"
   },
   {
    "level": "street",
@@ -103,10 +123,40 @@
    "customers": 90,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/23/2026 5:45:00 PM",
-   "crewstatus": "     ",
+   "EstRest": "",
+   "crewstatus": "DISP ",
    "cause": "",
    "incidentnumber": "004HMW"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "WOODSTOCK",
+   "hamlet": "WOODSTOCK",
+   "street": "REDDING RD",
+   "customers": 19,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004HO6"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "WALDO",
+   "town": "BELMONT",
+   "hamlet": "BELMONT",
+   "street": "BICKNELL RD",
+   "customers": 16,
+   "Outages": 16,
+   "incidents": 1,
+   "EstRest": "12/23/2026 11:00:00 PM",
+   "crewstatus": "ENRT ",
+   "cause": "",
+   "incidentnumber": "004HOC"
   }
  ]
 }
