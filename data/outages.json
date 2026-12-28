@@ -1,9 +1,9 @@
 {
- "lastUpdated": "2026-12-28 02:44:01",
+ "lastUpdated": "2026-12-28 13:37:21",
  "totals": {
   "customers": 691036,
-  "outages": 50,
-  "incidents": 22
+  "outages": 1808,
+  "incidents": 7
  },
  "southport": null,
  "lincolnCounty": {
@@ -11,20 +11,50 @@
   "opco": "CMP",
   "county": "LINCOLN",
   "customers": 29109,
-  "Outages": 44,
-  "incidents": 18,
-  "EstRest": "12/28/2026 6:00:00 AM"
+  "Outages": 951,
+  "incidents": 1,
+  "EstRest": "12/28/2026 2:30:00 PM"
  },
  "towns": [
   {
    "level": "town",
    "opco": "CMP",
-   "county": "SAGADAHOC",
-   "town": "BOWDOINHAM",
-   "customers": 1715,
-   "Outages": 2,
+   "county": "KNOX",
+   "town": "OWLS HEAD",
+   "customers": 1329,
+   "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/28/2026 6:00:00 AM"
+   "EstRest": "12/28/2026 2:15:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "YORK",
+   "town": "PARSONSFIELD",
+   "customers": 1411,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/28/2026 3:15:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "YORK",
+   "town": "ELIOT",
+   "customers": 3929,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/28/2026 3:15:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "HEBRON",
+   "customers": 602,
+   "Outages": 26,
+   "incidents": 1,
+   "EstRest": ""
   },
   {
    "level": "town",
@@ -32,59 +62,39 @@
    "county": "SAGADAHOC",
    "town": "WOOLWICH",
    "customers": 1862,
+   "Outages": 109,
+   "incidents": 2,
+   "EstRest": "12/28/2026 2:30:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "SAGADAHOC",
+   "town": "PHIPPSBURG",
+   "customers": 2152,
    "Outages": 2,
    "incidents": 1,
-   "EstRest": "12/28/2026 6:00:00 AM"
+   "EstRest": ""
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "BRUNSWICK",
-   "customers": 12129,
-   "Outages": 2,
-   "incidents": 2,
-   "EstRest": "12/28/2026 6:00:00 AM"
+   "county": "KENNEBEC",
+   "town": "PITTSTON",
+   "customers": 1554,
+   "Outages": 716,
+   "incidents": 1,
+   "EstRest": "12/28/2026 2:30:00 PM"
   },
   {
    "level": "town",
    "opco": "CMP",
-   "county": "LINCOLN",
-   "town": "BOOTHBAY",
-   "customers": 3057,
-   "Outages": 19,
-   "incidents": 7,
-   "EstRest": "12/28/2026 6:00:00 AM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "LINCOLN",
-   "town": "BOOTHBAY HARBOR",
-   "customers": 2628,
-   "Outages": 18,
-   "incidents": 7,
-   "EstRest": "12/28/2026 6:00:00 AM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "LINCOLN",
-   "town": "BRISTOL",
-   "customers": 3112,
-   "Outages": 5,
-   "incidents": 2,
-   "EstRest": "12/28/2026 6:00:00 AM"
-  },
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "LINCOLN",
-   "town": "SOUTH BRISTOL",
-   "customers": 1207,
+   "county": "KENNEBEC",
+   "town": "WHITEFIELD",
+   "customers": 1,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/28/2026 6:00:00 AM"
+   "EstRest": "12/28/2026 2:30:00 PM"
   },
   {
    "level": "town",
@@ -92,54 +102,124 @@
    "county": "LINCOLN",
    "town": "DRESDEN",
    "customers": 1052,
+   "Outages": 830,
+   "incidents": 1,
+   "EstRest": "12/28/2026 2:30:00 PM"
+  },
+  {
+   "level": "town",
+   "opco": "CMP",
+   "county": "LINCOLN",
+   "town": "WHITEFIELD",
+   "customers": 1336,
+   "Outages": 121,
+   "incidents": 1,
+   "EstRest": "12/28/2026 2:30:00 PM"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "KNOX",
+   "town": "OWLS HEAD",
+   "hamlet": "OWLS HEAD",
+   "street": "GINN POINT RD",
+   "customers": 14,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/28/2026 6:00:00 AM"
+   "EstRest": "12/28/2026 2:15:00 PM",
+   "crewstatus": "ENRT ",
+   "cause": "",
+   "incidentnumber": "004P09"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "YORK",
+   "town": "PARSONSFIELD",
+   "hamlet": "PARSONSFIELD",
+   "street": "NORTH RD",
+   "customers": 165,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/28/2026 3:15:00 PM",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004P3E"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "YORK",
+   "town": "ELIOT",
+   "hamlet": "ELIOT",
+   "street": "GOVERNOR HILL RD",
+   "customers": 39,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "12/28/2026 3:15:00 PM",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004P3B"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "OXFORD",
+   "town": "HEBRON",
+   "hamlet": "HEBRON",
+   "street": "GOODRICH RD",
+   "customers": 7,
+   "Outages": 7,
+   "incidents": 1,
+   "EstRest": "",
+   "crewstatus": "DISP ",
+   "cause": "",
+   "incidentnumber": "004P3G"
   },
   {
    "level": "street",
    "opco": "CMP",
    "county": "SAGADAHOC",
-   "town": "BOWDOINHAM",
-   "hamlet": "BOWDOINHAM",
-   "street": "BAY VIEW LANE",
+   "town": "PHIPPSBURG",
+   "hamlet": "PHIPPSBURG",
+   "street": "HOLLAND DR",
+   "customers": 13,
+   "Outages": 1,
+   "incidents": 1,
+   "EstRest": "",
+   "crewstatus": "     ",
+   "cause": "",
+   "incidentnumber": "004P30"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "KENNEBEC",
+   "town": "PITTSTON",
+   "hamlet": "PITTSTON",
+   "street": "ROBBINS LN",
+   "customers": 3,
+   "Outages": 3,
+   "incidents": 1,
+   "EstRest": "12/28/2026 2:30:00 PM",
+   "crewstatus": "ONST ",
+   "cause": "Equipment Interruption",
+   "incidentnumber": "004P2S"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "KENNEBEC",
+   "town": "WHITEFIELD",
+   "hamlet": "WHITEFIELD",
+   "street": "THAYER RD",
    "customers": 1,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/28/2026 6:00:00 AM",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004OSR"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "SAGADAHOC",
-   "town": "WOOLWICH",
-   "hamlet": "WOOLWICH",
-   "street": "STAGECOACH RD",
-   "customers": 20,
-   "Outages": 2,
-   "incidents": 1,
-   "EstRest": "12/28/2026 6:00:00 AM",
+   "EstRest": "12/28/2026 2:30:00 PM",
    "crewstatus": "ONST ",
-   "cause": "",
-   "incidentnumber": "004OT6"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "LINCOLN",
-   "town": "SOUTH BRISTOL",
-   "hamlet": "SOUTH BRISTOL",
-   "street": "S RD",
-   "customers": 32,
-   "Outages": 1,
-   "incidents": 1,
-   "EstRest": "12/28/2026 6:00:00 AM",
-   "crewstatus": "DISP ",
-   "cause": "",
-   "incidentnumber": "004OUE"
+   "cause": "Equipment Interruption",
+   "incidentnumber": "004P2S"
   },
   {
    "level": "street",
@@ -147,14 +227,29 @@
    "county": "LINCOLN",
    "town": "DRESDEN",
    "hamlet": "DRESDEN",
-   "street": "PERRY DR",
-   "customers": 16,
+   "street": "DENSMORE LN",
+   "customers": 7,
+   "Outages": 7,
+   "incidents": 1,
+   "EstRest": "12/28/2026 2:30:00 PM",
+   "crewstatus": "ONST ",
+   "cause": "Equipment Interruption",
+   "incidentnumber": "004P2S"
+  },
+  {
+   "level": "street",
+   "opco": "CMP",
+   "county": "KENNEBEC",
+   "town": "WHITEFIELD",
+   "hamlet": "WHITEFIELD",
+   "street": "THAYER RD",
+   "customers": 1,
    "Outages": 1,
    "incidents": 1,
-   "EstRest": "12/28/2026 6:00:00 AM",
-   "crewstatus": "     ",
-   "cause": "",
-   "incidentnumber": "004OUJ"
+   "EstRest": "12/28/2026 2:30:00 PM",
+   "crewstatus": "ONST ",
+   "cause": "Equipment Interruption",
+   "incidentnumber": "004P2S"
   }
  ]
 }
