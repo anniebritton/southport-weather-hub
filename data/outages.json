@@ -1,37 +1,11 @@
 {
- "lastUpdated": "2027-01-01 22:04:53",
+ "lastUpdated": "2027-01-02 05:18:13",
  "totals": {
   "customers": 691139,
-  "outages": 63,
-  "incidents": 1
+  "outages": 0,
+  "incidents": 0
  },
  "southport": null,
  "lincolnCounty": null,
- "towns": [
-  {
-   "level": "town",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "GORHAM",
-   "customers": 8159,
-   "Outages": 63,
-   "incidents": 1,
-   "EstRest": "1/2/2027 2:00:00 AM"
-  },
-  {
-   "level": "street",
-   "opco": "CMP",
-   "county": "CUMBERLAND",
-   "town": "GORHAM",
-   "hamlet": "GORHAM",
-   "street": "PLUMMER RD",
-   "customers": 55,
-   "Outages": 52,
-   "incidents": 1,
-   "EstRest": "1/2/2027 2:00:00 AM",
-   "crewstatus": "DISP ",
-   "cause": "Equipment Interruption",
-   "incidentnumber": "004VZE"
-  }
- ]
+ "towns": []
 }
